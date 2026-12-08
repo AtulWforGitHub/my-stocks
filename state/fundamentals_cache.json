@@ -9127,5 +9127,28 @@
   "most_recent_quarter": 1774915200,
   "retrieved_at": "2026-12-02T09:14:56+00:00",
   "schema": 2
+ },
+ "HFCL.NS": {
+  "available": true,
+  "market_cap_cr": 26652.6015488,
+  "roe": 0.18656,
+  "roe_derived": false,
+  "op_margin": 0.18625,
+  "rev_growth": 1.436,
+  "earn_growth": 4.021,
+  "debt_to_equity": 0.33675,
+  "fcf_cr": -850.548736,
+  "ocf_cr": 120.7399936,
+  "trailing_pe": 30.39616,
+  "forward_pe": 20.984337,
+  "pb": 4.721078,
+  "ev_ebitda": 18.343,
+  "insider_pct": 0.34229,
+  "is_financial": false,
+  "industry": "Communication Equipment",
+  "last_fiscal_year_end": 1774915200,
+  "most_recent_quarter": 1790726400,
+  "retrieved_at": "2026-12-08T00:39:01+00:00",
+  "schema": 2
  }
 }
