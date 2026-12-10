@@ -300,10 +300,10 @@
   "retrieved_at": "2026-11-17T20:00:45+00:00"
  },
  "OIL.NS": {
-  "rev_cagr": -0.020177669112906194,
+  "rev_cagr": null,
   "ni_cagr": -0.08805218667091252,
   "years": 3,
-  "retrieved_at": "2026-10-16T12:54:34+00:00"
+  "retrieved_at": "2026-12-10T01:41:02+00:00"
  },
  "LINDEINDIA.NS": {
   "rev_cagr": 0.0033416001626809244,
@@ -1230,10 +1230,10 @@
   "retrieved_at": "2026-11-02T20:59:27+00:00"
  },
  "ANTHEM.NS": {
-  "rev_cagr": 0.2620007469781338,
+  "rev_cagr": null,
   "ni_cagr": 0.15389575203384465,
   "years": 3,
-  "retrieved_at": "2026-11-09T21:35:51+00:00"
+  "retrieved_at": "2026-12-10T01:41:00+00:00"
  },
  "ENGINERSIN.NS": {
   "rev_cagr": 0.05675769384610363,
@@ -1242,28 +1242,28 @@
   "retrieved_at": "2026-11-09T21:40:01+00:00"
  },
  "INOXINDIA.NS": {
-  "rev_cagr": 0.1824729886021157,
+  "rev_cagr": null,
   "ni_cagr": 0.18561817781301837,
   "years": 3,
-  "retrieved_at": "2026-11-09T21:40:03+00:00"
+  "retrieved_at": "2026-12-10T01:40:57+00:00"
  },
  "CEMPRO.NS": {
-  "rev_cagr": 0.2549584362753401,
+  "rev_cagr": null,
   "ni_cagr": 0.6881436914410628,
   "years": 3,
-  "retrieved_at": "2026-11-09T21:40:04+00:00"
+  "retrieved_at": "2026-12-10T01:40:58+00:00"
  },
  "NBCC.NS": {
-  "rev_cagr": 0.12859813353188754,
+  "rev_cagr": null,
   "ni_cagr": 0.3924997288567158,
   "years": 3,
-  "retrieved_at": "2026-11-09T21:42:52+00:00"
+  "retrieved_at": "2026-12-10T01:40:56+00:00"
  },
  "ZENTEC.NS": {
-  "rev_cagr": 0.46470860512515166,
+  "rev_cagr": null,
   "ni_cagr": 0.6541920509655732,
   "years": 3,
-  "retrieved_at": "2026-11-09T21:42:53+00:00"
+  "retrieved_at": "2026-12-10T01:41:01+00:00"
  },
  "MMTC.NS": {
   "rev_cagr": -0.9011219508014999,
@@ -1300,5 +1300,11 @@
   "ni_cagr": 0.011788582382425083,
   "years": 3,
   "retrieved_at": "2026-12-08T00:39:03+00:00"
+ },
+ "STARHEALTH.NS": {
+  "rev_cagr": null,
+  "ni_cagr": -0.03436784202906973,
+  "years": 3,
+  "retrieved_at": "2026-12-10T01:48:00+00:00"
  }
 }
