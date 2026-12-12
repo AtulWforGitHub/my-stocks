@@ -1,7 +1,7 @@
 {
  "outcome": "skipped",
  "run_date": "2026-12-12",
- "finished_at": "2026-12-12T04:24:04+00:00",
+ "finished_at": "2026-12-12T07:09:04+00:00",
  "mode": "real",
  "provider": "",
  "price_date": null,
@@ -94,7 +94,7 @@
   "mode": "real"
  },
  "last_failure": {
-  "at": "2026-12-12T04:24:04+00:00",
+  "at": "2026-12-12T07:09:04+00:00",
   "run_date": "2026-12-12",
   "why": "skipped"
  }
